@@ -1332,30 +1332,8 @@
       "weekday": "Sábado",
       "week": "Semana 1",
       "start": "08:00",
-      "end": "12:00",
+      "end": "17:00",
       "type": "normal"
-    },
-    {
-      "store": "tienda8",
-      "storeName": "C.C Fontanar",
-      "month": "Diciembre",
-      "year": 2026,
-      "date": "2026-12-06",
-      "dayNumber": 6,
-      "weekday": "Domingo",
-      "week": "Semana 1",
-      "type": "guardia"
-    },
-    {
-      "store": "tienda9",
-      "storeName": "Bima",
-      "month": "Diciembre",
-      "year": 2026,
-      "date": "2026-12-06",
-      "dayNumber": 6,
-      "weekday": "Domingo",
-      "week": "Semana 1",
-      "type": "guardia"
     },
     {
       "store": "tienda8",
@@ -1371,8 +1349,8 @@
       "type": "normal"
     },
     {
-      "store": "tienda9",
-      "storeName": "Bima",
+      "store": "tienda1",
+      "storeName": "C.C Colina",
       "month": "Diciembre",
       "year": 2026,
       "date": "2026-12-08",
@@ -1388,19 +1366,6 @@
       "storeName": "C.C Fontanar",
       "month": "Diciembre",
       "year": 2026,
-      "date": "2026-12-09",
-      "dayNumber": 9,
-      "weekday": "Miércoles",
-      "week": "Semana 2",
-      "start": "08:00",
-      "end": "16:00",
-      "type": "normal"
-    },
-    {
-      "store": "tienda9",
-      "storeName": "Bima",
-      "month": "Diciembre",
-      "year": 2026,
       "date": "2026-12-10",
       "dayNumber": 10,
       "weekday": "Jueves",
@@ -1410,8 +1375,8 @@
       "type": "normal"
     },
     {
-      "store": "tienda8",
-      "storeName": "C.C Fontanar",
+      "store": "tienda9",
+      "storeName": "Bima",
       "month": "Diciembre",
       "year": 2026,
       "date": "2026-12-11",
@@ -1432,34 +1397,12 @@
       "weekday": "Sábado",
       "week": "Semana 2",
       "start": "08:00",
-      "end": "12:00",
+      "end": "17:00",
       "type": "normal"
-    },
-    {
-      "store": "tienda8",
-      "storeName": "C.C Fontanar",
-      "month": "Diciembre",
-      "year": 2026,
-      "date": "2026-12-13",
-      "dayNumber": 13,
-      "weekday": "Domingo",
-      "week": "Semana 2",
-      "type": "guardia"
     },
     {
       "store": "tienda9",
       "storeName": "Bima",
-      "month": "Diciembre",
-      "year": 2026,
-      "date": "2026-12-13",
-      "dayNumber": 13,
-      "weekday": "Domingo",
-      "week": "Semana 2",
-      "type": "guardia"
-    },
-    {
-      "store": "tienda8",
-      "storeName": "C.C Fontanar",
       "month": "Diciembre",
       "year": 2026,
       "date": "2026-12-14",
@@ -1471,8 +1414,8 @@
       "type": "normal"
     },
     {
-      "store": "tienda9",
-      "storeName": "Bima",
+      "store": "tienda8",
+      "storeName": "C.C Fontanar",
       "month": "Diciembre",
       "year": 2026,
       "date": "2026-12-15",
@@ -1484,8 +1427,8 @@
       "type": "normal"
     },
     {
-      "store": "tienda8",
-      "storeName": "C.C Fontanar",
+      "store": "tienda9",
+      "storeName": "Bima",
       "month": "Diciembre",
       "year": 2026,
       "date": "2026-12-16",
@@ -1497,8 +1440,8 @@
       "type": "normal"
     },
     {
-      "store": "tienda9",
-      "storeName": "Bima",
+      "store": "tienda8",
+      "storeName": "C.C Fontanar",
       "month": "Diciembre",
       "year": 2026,
       "date": "2026-12-17",
@@ -1510,8 +1453,8 @@
       "type": "normal"
     },
     {
-      "store": "tienda8",
-      "storeName": "C.C Fontanar",
+      "store": "tienda9",
+      "storeName": "Bima",
       "month": "Diciembre",
       "year": 2026,
       "date": "2026-12-18",
@@ -1532,30 +1475,8 @@
       "weekday": "Sábado",
       "week": "Semana 3",
       "start": "08:00",
-      "end": "12:00",
+      "end": "17:00",
       "type": "normal"
-    },
-    {
-      "store": "tienda8",
-      "storeName": "C.C Fontanar",
-      "month": "Diciembre",
-      "year": 2026,
-      "date": "2026-12-20",
-      "dayNumber": 20,
-      "weekday": "Domingo",
-      "week": "Semana 3",
-      "type": "guardia"
-    },
-    {
-      "store": "tienda9",
-      "storeName": "Bima",
-      "month": "Diciembre",
-      "year": 2026,
-      "date": "2026-12-20",
-      "dayNumber": 20,
-      "weekday": "Domingo",
-      "week": "Semana 3",
-      "type": "guardia"
     },
     {
       "store": "tienda8",
@@ -1632,40 +1553,18 @@
       "weekday": "Sábado",
       "week": "Semana 4",
       "start": "08:00",
-      "end": "12:00",
+      "end": "17:00",
       "type": "normal"
     },
     {
-      "store": "tienda8",
-      "storeName": "C.C Fontanar",
+      "store": "tienda2",
+      "storeName": "Zona Calle 82",
       "month": "Diciembre",
       "year": 2026,
       "date": "2026-12-27",
       "dayNumber": 27,
       "weekday": "Domingo",
       "week": "Semana 4",
-      "type": "guardia"
-    },
-    {
-      "store": "tienda9",
-      "storeName": "Bima",
-      "month": "Diciembre",
-      "year": 2026,
-      "date": "2026-12-27",
-      "dayNumber": 27,
-      "weekday": "Domingo",
-      "week": "Semana 4",
-      "type": "guardia"
-    },
-    {
-      "store": "tienda8",
-      "storeName": "C.C Fontanar",
-      "month": "Diciembre",
-      "year": 2026,
-      "date": "2026-12-28",
-      "dayNumber": 28,
-      "weekday": "Lunes",
-      "week": "Semana 5",
       "start": "08:00",
       "end": "17:00",
       "type": "normal"
@@ -1675,12 +1574,12 @@
       "storeName": "Bima",
       "month": "Diciembre",
       "year": 2026,
-      "date": "2026-12-29",
-      "dayNumber": 29,
-      "weekday": "Martes",
+      "date": "2026-12-28",
+      "dayNumber": 28,
+      "weekday": "Lunes",
       "week": "Semana 5",
       "start": "08:00",
-      "end": "16:00",
+      "end": "17:00",
       "type": "normal"
     },
     {
